@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TechWorld Informática</title>
+  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="TechWorld - celulares, tablets, TVs e acessórios. Loja de informática com suporte e garantia.">
+</head>
+<body>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <div class="brand">
+        <div class="logo">💻</div>
+        <div>
+          <div class="brand-title">TechWorld</div>
+          <div class="brand-sub">Loja de Informática</div>
+        </div>
+      </div>
+
+      <nav class="menu">
+        <a href="#home" class="menu-item active">Home</a>
+        <a href="#produtos" class="menu-item">Produtos</a>
+        <a href="#sobre" class="menu-item">Sobre</a>
+        <a href="#contato" class="menu-item">Contato</a>
+        <button id="openCadastroBtnNav" class="btn btn-primary hidden">Cadastrar Produto</button>
+        <button id="authToggleBtn" class="btn btn-outline">Login</button>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Bem-vindo à <span class="accent">TechWorld</span></h1>
+      <p class="lead">Celulares, tablets, TVs, acessórios e soluções completas de hardware e suporte — qualidade, preço justo e assistência técnica.</p>
+      <div class="hero-ctas">
+        <a href="#produtos" class="btn btn-primary">Ver Produtos</a>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <strong>📱 Celulares</strong>
+          <span>Smartphones das principais marcas</span>
+        </div>
+        <div class="feature">
+          <strong>💻 Notebooks</strong>
+          <span>Modelos para trabalho e games</span>
+        </div>
+        <div class="feature">
+          <strong>📺 TVs</strong>
+          <span>Telas com alta resolução e smart features</span>
+        </div>
+        <div class="feature">
+          <strong>🎧 Acessórios</strong>
+          <span>Fones, cabos, capas, SSDs e periféricos</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="card-grid">
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=1" alt="celular">
+          <div class="pc-meta"><strong>Smartphone X</strong><span>R$ 2.199</span></div>
+        </div>
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=3" alt="notebook">
+          <div class="pc-meta"><strong>Notebook Pro</strong><span>R$ 7.999</span></div>
+        </div>
+        <div class="product-card">
+          <img src="data:image/jpeg;base64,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" alt="tv">
+          <div class="pc-meta"><strong>TV Ultra 4K</strong><span>R$ 3.999</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="produtos" class="section">
+    <div class="container">
+      <h2>Produtos em Destaque</h2>
+      <p class="section-lead">Explore nossas categorias — clique em uma categoria para filtrar.</p>
+
+      <div class="categories">
+        <button class="chip active" data-filter="all">Todos</button>
+        <button class="chip" data-filter="celular">Celulares</button>
+        <button class="chip" data-filter="notebook">Notebooks</button>
+        <button class="chip" data-filter="tablet">Tablets</button>
+        <button class="chip" data-filter="tv">TVs</button>
+        <button class="chip" data-filter="acessorio">Acessórios</button>
+      </div>
+
+      <div id="productGrid" class="grid">
+        </div>
+    </div>
+  </section>
+
+  <section id="sobre" class="section alt">
+    <div class="container">
+      <h2>Sobre a TechWorld</h2>
+      <p class="section-lead">Somos uma loja de tecnologia com foco em atendimento, garantia e entrega rápida. Oferecemos montagem de PCs, suporte técnico e planos de manutenção corporativa.</p>
+
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>Missão</h3>
+          <p>Entregar tecnologia acessível e suporte confiável para pessoas e empresas.</p>
+        </div>
+        <div class="about-card">
+          <h3>Visão</h3>
+          <p>Ser referência regional em soluções de TI e serviços tecnológicos até 2028.</p>
+        </div>
+        <div class="about-card">
+          <h3>Valores</h3>
+          <p>Transparência, qualidade e proximidade com o cliente.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="section">
+    <div class="container">
+      <h2>Contato</h2>
+      <p class="section-lead">Fale conosco — estamos prontos para ajudar.</p>
+
+      <div class="contact-grid">
+        <form id="contactForm" class="contact-form">
+          <input type="text" id="name" placeholder="Seu nome" required>
+          <input type="email" id="email" placeholder="Seu e-mail" required>
+          <textarea id="message" placeholder="Mensagem" rows="5" required></textarea>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+          </div>
+        </form>
+
+        <div class="contact-info">
+          <h3>Atendimento</h3>
+          <p>Seg–Sex: 9h–18h • Sáb: 9h–13h</p>
+          <p><strong>Telefone:</strong> (11) 4000-0000</p>
+          <p><strong>Endereço:</strong> Rua Exemplo, 123 — Centro</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>© <span id="year"></span> TechWorld • Todos os direitos reservados</div>
+      <div class="footer-links">
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="loginModal" class="modal hidden">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h3>Entrar no Sistema</h3>
+        <button id="closeLogin" class="close">✕</button>
+      </div>
+
+      <form id="loginForm" class="login-form">
+        <label for="loginId">ID (ou E-mail)</label>
+        <input type="text" id="loginId" placeholder="ID ou E-mail" required>
+        <label for="loginSenha">Senha</label>
+        <input type="password" id="loginSenha" placeholder="Senha" required>
+
+        <div id="loginError" class="login-error hidden">Credenciais incorretas — tente novamente.</div>
+        
+        <p style="text-align:center; margin-top:15px; font-size:14px; color:#555">
+            Não tem conta? <a href="#" id="openRegisterFromLogin" style="color:#4361ee; text-decoration:none;">Cadastre-se aqui.</a>
+        </p>
+
+        <div class="form-actions">
+          <button type="button" id="cancelLogin" class="btn btn-outline">Cancelar</button>
+          <button type="submit" class="btn btn-primary">Entrar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  
+  <div id="registerModal" class="modal hidden">
+    <div class="modal-panel" style="max-width: 480px;">
+        <div class="modal-header">
+            <h3>Criar Nova Conta</h3>
+            <button id="closeRegister" class="close">✕</button>
+        </div>
+
+        <form id="registerForm" class="login-form">
+            <label for="regNome">Nome Completo</label>
+            <input type="text" id="regNome" placeholder="Seu nome" required>
+            
+            <label for="regCpf">CPF</label>
+            <input type="text" id="regCpf" placeholder="000.000.000-00" required>
+
+            <label for="regEmail">E-mail</label>
+            <input type="email" id="regEmail" placeholder="seu.email@exemplo.com" required>
+
+            <label for="regSenha">Senha</label>
+            <input type="password" id="regSenha" placeholder="Mínimo 6 caracteres" required>
+
+            <label for="regConfirmaSenha">Confirme a Senha</label>
+            <input type="password" id="regConfirmaSenha" placeholder="Repita a senha" required>
+
+            <div id="registerError" class="login-error hidden"></div>
+
+            <p style="text-align:center; margin-top:15px; font-size:14px; color:#555">
+                Já possui uma conta? <a href="#" id="openLoginFromRegister" style="color:#4361ee; text-decoration:none;">Faça o Login.</a>
+            </p>
+
+            <div class="form-actions">
+                <button type="button" id="cancelRegister" class="btn btn-outline">Cancelar</button>
+                <button type="submit" class="btn btn-primary">Cadastrar</button>
+            </div>
+        </form>
+    </div>
+  </div>
+
+
+  <div id="cadastroModal" class="modal hidden">
+    <div class="modal-panel" style="max-width: 550px;">
+      <div class="modal-header">
+        <h3>Cadastro de Novo Produto (RF01)</h3>
+        <button id="closeCadastro" class="close">✕</button>
+      </div>
+
+      <form id="cadastroForm" class="cadastro-form">
+        <div class="form-grid form-span-2">
+            <div class="form-span-2">
+                <label for="cadNome">Nome/Descrição</label>
+                <input type="text" id="cadNome" placeholder="Nome ou Descrição do Produto" required>
+            </div>
+            
+            <div class="form-grid">
+                <div>
+                    <label for="cadCodigo">Código do Produto</label>
+                    <input type="text" id="cadCodigo" placeholder="RF04: ID do produto" required>
+                </div>
+                <div>
+                    <label for="cadLote">Nº do Lote</label>
+                    <input type="text" id="cadLote" placeholder="RF04: Número do lote" required>
+                </div>
+            </div>
+
+            <div class="form-grid">
+                <div>
+                    <label for="cadPreco">Preço (R$)</label>
+                    <input type="number" step="0.01" id="cadPreco" required>
+                </div>
+                <div>
+                    <label for="cadCategoria">Categoria</label>
+                    <select id="cadCategoria" required>
+                        <option value="celular">Celulares</option>
+                        <option value="notebook">Notebooks</option>
+                        <option value="tablet">Tablets</option>
+                        <option value="tv">TVs</option>
+                        <option value="acessorio">Acessórios</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-grid">
+                <div>
+                    <label for="cadQuantidade">Qtde em Estoque</label>
+                    <input type="number" id="cadQuantidade" required>
+                </div>
+                <div>
+                    <label for="cadEstoqueMinimo">Estoque Mínimo (RF05)</label>
+                    <input type="number" id="cadEstoqueMinimo" value="5" required>
+                </div>
+            </div>
+
+            <div class="form-grid form-span-2">
+                <label style="margin-top:0">Dimensões/Peso</label>
+                <div class="form-grid" style="grid-template-columns: 1fr 1fr 1fr;">
+                    <input type="text" id="cadDimensoes" placeholder="Dimensões (LxAxP)" required>
+                    <input type="text" id="cadTamanho" placeholder="Tamanho (cm)" required>
+                    <input type="text" id="cadPeso" placeholder="Peso (kg)" required>
+                </div>
+            </div>
+
+            <div class="form-span-2">
+                <label for="cadTensao">Tensão</label>
+                <input type="text" id="cadTensao" placeholder="110V/220V/Bivolt" required>
+            </div>
+            <div class="form-span-2">
+                <label for="cadResolucao">Resolução de Tela</label>
+                <input type="text" id="cadResolucao" placeholder="Ex: 1920x1080 (Full HD)" required>
+            </div>
+            <div class="form-span-2">
+                <label for="cadCapacidade">Capacidade de Armazenamento</label>
+                <input type="text" id="cadCapacidade" placeholder="Ex: 256GB SSD, 1TB HDD" required>
+            </div>
+            <div class="form-span-2">
+                <label for="cadConectividade">Conectividade</label>
+                <input type="text" id="cadConectividade" placeholder="Ex: Wi-Fi 6, Bluetooth 5.0, 5G" required>
+            </div>
+            <div class="form-span-2">
+                <label for="cadImgUrl">URL da Imagem (Opcional)</label>
+                <input type="url" id="cadImgUrl" value="https://via.placeholder.com/800x600?text=Novo+Produto" placeholder="URL da imagem">
+            </div>
+        </div>
+
+        <div class="form-actions form-span-2">
+          <button type="button" id="cancelCadastro" class="btn btn-outline">Cancelar</button>
+          <button type="submit" class="btn btn-primary">Salvar Produto</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
